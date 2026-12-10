@@ -250,3 +250,7 @@ Aspiring Data Analyst | Power BI | SQL | Python | Excel
 
 
 
+https://github.com/user-attachments/assets/8adfa68b-40fc-462d-8d1e-cad2b7d3071d
+
+
+
