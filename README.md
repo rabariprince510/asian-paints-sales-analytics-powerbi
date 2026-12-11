@@ -238,12 +238,12 @@ Aspiring Data Analyst | Power BI | SQL | Python | Excel
 **Domain:** Sales, Retail & Business Performance Analytics
 
 # Screenshots of the project is given below:
+<img width="987" height="548" alt="Screenshot (629)" src="https://github.com/user-attachments/assets/6217a3a8-bd1b-429d-ab86-b9ff8e6c9f8a" />
+<img width="990" height="550" alt="Screenshot (630)" src="https://github.com/user-attachments/assets/f8ac0e18-45c4-4b51-acc8-a9ae58ddadf6" />
+<img width="991" height="552" alt="Screenshot (631)" src="https://github.com/user-attachments/assets/d2b5bb14-1c12-4a86-ad7c-e5f8776d7e26" />
+<img width="988" height="552" alt="Screenshot (632)" src="https://github.com/user-attachments/assets/500b2a81-d0ce-4280-bb6f-70043725a1a6" />
+<img width="985" height="550" alt="Screenshot (633)" src="https://github.com/user-attachments/assets/af0f0529-3400-401e-a95c-499fc7eb89f1" />
 
-<img width="1366" height="768" alt="Screenshot (629)" src="https://github.com/user-attachments/assets/825facbf-df8b-494d-b536-fa01deb331ff" />
-<img width="1366" height="768" alt="Screenshot (630)" src="https://github.com/user-attachments/assets/c58eea51-43fb-45e6-9588-830b0723378d" />
-<img width="1366" height="768" alt="Screenshot (631)" src="https://github.com/user-attachments/assets/48c971a5-f331-4096-a2c0-6cd6620f3b10" />
-<img width="1366" height="768" alt="Screenshot (632)" src="https://github.com/user-attachments/assets/7d637df8-72b6-4e14-90fd-18b1fe8b6088" />
-<img width="1366" height="768" alt="Screenshot (633)" src="https://github.com/user-attachments/assets/f4638b5b-b371-473a-bbc3-c784d6fcd283" />
 
 # Video explaining project is given below:
 
